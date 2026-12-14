@@ -1,5 +1,5 @@
 {
- "maj_local": "13/12/2026 à 23:18",
+ "maj_local": "14/12/2026 à 10:15",
  "fuseau": "heure de Paris",
  "bande": [
   50,
@@ -18,16 +18,16 @@
   "chemin": "bundle"
  },
  "kpi": {
-  "en_ligne": 1169,
+  "en_ligne": 1163,
   "mediane": 75.0,
-  "q1": 65.0,
+  "q1": 65.495,
   "q3": 80.0,
-  "vendues": 1751,
-  "vendues_7j": 133,
+  "vendues": 1755,
+  "vendues_7j": 137,
   "delai_h": 47.93333333333333,
-  "delai_n": 1751,
+  "delai_n": 1755,
   "vente_med": 69.0,
-  "baisses": 2083,
+  "baisses": 2088,
   "hausses": 95,
   "baisse_med": 6.666666666666667,
   "multiple_lo": 2.0839121978327313,
@@ -1373,6 +1373,16 @@
    "complet": 1,
    "med_vente": 60.0,
    "n_ventes": 10
+  },
+  {
+   "ts": "2026-12-14 09:15",
+   "n": 1137,
+   "med": 75.0,
+   "q1": 66.0,
+   "q3": 80.0,
+   "complet": 1,
+   "med_vente": 60.0,
+   "n_ventes": 4
   }
  ],
  "hist": {
@@ -1402,26 +1412,26 @@
   "counts": [
    15,
    39,
-   111,
-   212,
-   181,
+   109,
+   208,
+   182,
    188,
    154,
    78,
-   68,
+   66,
    23,
    33,
    4,
-   8,
-   2,
-   11,
+   9,
+   3,
+   10,
    4,
    12,
    6,
    6,
    14
   ],
-  "total": 1169,
+  "total": 1163,
   "mediane": 75.0
  },
  "ventes_prix": [
@@ -1674,6 +1684,10 @@
   59.99,
   59.99,
   59.99,
+  60.0,
+  60.0,
+  60.0,
+  60.0,
   60.0,
   60.0,
   60.0,
@@ -3465,6 +3479,10 @@
   {
    "jour": "2026-12-13",
    "n": 13
+  },
+  {
+   "jour": "2026-12-14",
+   "n": 4
   }
  ],
  "jours": [
@@ -8148,75 +8166,112 @@
     ],
     "total": 1143
    }
+  },
+  {
+   "date": "2026-12-14",
+   "nouvelles": 5,
+   "med_offre": 75.0,
+   "n_offre": 1137,
+   "ventes": 4,
+   "prix_ventes": [
+    60.0,
+    60.0,
+    60.0,
+    60.0
+   ],
+   "stock_partiel": false,
+   "stock_estime": false,
+   "lacune": false,
+   "corrige": false,
+   "retirees": 7,
+   "baisses": 5,
+   "baisse_med": 4.761904761904762,
+   "med_vente": 60.0,
+   "hist": {
+    "counts": [
+     10,
+     35,
+     108,
+     207,
+     179,
+     188,
+     153,
+     74,
+     65,
+     23,
+     28,
+     4,
+     9,
+     3,
+     10,
+     4,
+     11,
+     6,
+     6,
+     14
+    ],
+    "total": 1137
+   }
   }
  ],
  "resume_jour": {
-  "date": "2026-12-13",
-  "nouvelles": 37,
+  "date": "2026-12-14",
+  "nouvelles": 5,
   "med_offre": 75.0,
-  "n_offre": 1143,
-  "ventes": 13,
+  "n_offre": 1137,
+  "ventes": 4,
   "prix_ventes": [
-   50.0,
-   54.99,
-   55.0,
    60.0,
    60.0,
    60.0,
-   60.0,
-   60.0,
-   60.0,
-   62.0,
-   62.0,
-   63.0,
-   115.0
+   60.0
   ],
   "stock_partiel": false,
   "stock_estime": false,
   "lacune": false,
   "corrige": false,
-  "retirees": 37,
-  "baisses": 8,
-  "baisse_med": 7.17948717948718,
+  "retirees": 7,
+  "baisses": 5,
+  "baisse_med": 4.761904761904762,
   "med_vente": 60.0,
   "hist": {
    "counts": [
     10,
     35,
-    110,
-    211,
-    178,
+    108,
+    207,
+    179,
     188,
     153,
     74,
-    67,
+    65,
     23,
     28,
     4,
-    8,
-    2,
-    11,
+    9,
+    3,
+    10,
     4,
     11,
     6,
     6,
     14
    ],
-   "total": 1143
+   "total": 1137
   },
-  "jour_precedent": "2026-12-12",
+  "jour_precedent": "2026-12-13",
   "med_offre_delta": 0.0
  },
  "ecartees": {
-  "hors_bande": 2535,
-  "lots": 1368,
-  "etranger": 898
+  "hors_bande": 2539,
+  "lots": 1366,
+  "etranger": 902
  },
  "couverture": {
-  "ts": "2026-12-13 22:18",
+  "ts": "2026-12-14 09:15",
   "complet": 1,
   "pages": 79,
   "tranches": 37,
-  "fuites": 1
+  "fuites": 5
  }
 }
