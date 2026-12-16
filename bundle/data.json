@@ -1,5 +1,5 @@
 {
- "maj_local": "15/12/2026 à 23:18",
+ "maj_local": "16/12/2026 à 10:16",
  "fuseau": "heure de Paris",
  "bande": [
   50,
@@ -18,17 +18,17 @@
   "chemin": "bundle"
  },
  "kpi": {
-  "en_ligne": 1149,
+  "en_ligne": 1144,
   "mediane": 75.0,
   "q1": 66.0,
   "q3": 80.0,
-  "vendues": 1786,
-  "vendues_7j": 116,
+  "vendues": 1793,
+  "vendues_7j": 123,
   "delai_h": 47.93333333333333,
-  "delai_n": 1786,
+  "delai_n": 1793,
   "vente_med": 69.0,
-  "baisses": 2117,
-  "hausses": 96,
+  "baisses": 2120,
+  "hausses": 97,
   "baisse_med": 6.666666666666667,
   "multiple_lo": 2.0839121978327313,
   "multiple_hi": 2.0839121978327313
@@ -1413,6 +1413,16 @@
    "complet": 1,
    "med_vente": 62.0,
    "n_ventes": 13
+  },
+  {
+   "ts": "2026-12-16 09:16",
+   "n": 1119,
+   "med": 75.0,
+   "q1": 67.0,
+   "q3": 80.0,
+   "complet": 1,
+   "med_vente": 57.0,
+   "n_ventes": 7
   }
  ],
  "hist": {
@@ -1441,27 +1451,27 @@
   ],
   "counts": [
    16,
-   36,
-   101,
-   209,
-   185,
-   188,
+   33,
+   100,
+   208,
+   186,
+   189,
    149,
-   75,
+   74,
    66,
-   23,
-   34,
+   22,
+   35,
    4,
    8,
    3,
    8,
-   6,
+   5,
    13,
    4,
    8,
    13
   ],
-  "total": 1149,
+  "total": 1144,
   "mediane": 75.0
  },
  "ventes_prix": [
@@ -1598,11 +1608,15 @@
   55.0,
   55.0,
   55.0,
+  55.0,
+  55.0,
   55.99,
   55.99,
+  55.99,
   56.0,
   56.0,
   56.0,
+  57.0,
   57.0,
   57.0,
   57.0,
@@ -1720,6 +1734,8 @@
   59.99,
   59.99,
   59.99,
+  60.0,
+  60.0,
   60.0,
   60.0,
   60.0,
@@ -3149,6 +3165,7 @@
   95.0,
   95.0,
   95.99,
+  96.99,
   98.98,
   99.99,
   99.99,
@@ -3548,6 +3565,10 @@
   {
    "jour": "2026-12-15",
    "n": 19
+  },
+  {
+   "jour": "2026-12-16",
+   "n": 7
   }
  ],
  "jours": [
@@ -8088,7 +8109,7 @@
    "stock_estime": false,
    "lacune": false,
    "corrige": false,
-   "retirees": 32,
+   "retirees": 31,
    "baisses": 7,
    "baisse_med": 5.555555555555555,
    "med_vente": 60.0,
@@ -8350,81 +8371,118 @@
     ],
     "total": 1125
    }
+  },
+  {
+   "date": "2026-12-16",
+   "nouvelles": 7,
+   "med_offre": 75.0,
+   "n_offre": 1119,
+   "ventes": 7,
+   "prix_ventes": [
+    55.0,
+    55.0,
+    55.99,
+    57.0,
+    60.0,
+    60.0,
+    96.99
+   ],
+   "stock_partiel": false,
+   "stock_estime": false,
+   "lacune": false,
+   "corrige": false,
+   "retirees": 6,
+   "baisses": 3,
+   "baisse_med": 4.615384615384616,
+   "med_vente": 57.0,
+   "hist": {
+    "counts": [
+     12,
+     30,
+     98,
+     207,
+     183,
+     189,
+     148,
+     70,
+     65,
+     22,
+     30,
+     4,
+     8,
+     3,
+     8,
+     5,
+     12,
+     4,
+     8,
+     13
+    ],
+    "total": 1119
+   }
   }
  ],
  "resume_jour": {
-  "date": "2026-12-15",
-  "nouvelles": 35,
+  "date": "2026-12-16",
+  "nouvelles": 7,
   "med_offre": 75.0,
-  "n_offre": 1125,
-  "ventes": 19,
+  "n_offre": 1119,
+  "ventes": 7,
   "prix_ventes": [
    55.0,
-   59.0,
+   55.0,
+   55.99,
+   57.0,
    60.0,
    60.0,
-   60.0,
-   60.0,
-   60.0,
-   60.0,
-   60.0,
-   60.0,
-   62.0,
-   65.0,
-   65.0,
-   70.0,
-   75.0,
-   80.0,
-   84.99,
-   120.0,
-   125.0
+   96.99
   ],
   "stock_partiel": false,
   "stock_estime": false,
   "lacune": false,
   "corrige": false,
-  "retirees": 34,
-  "baisses": 17,
-  "baisse_med": 7.142857142857142,
-  "med_vente": 60.0,
+  "retirees": 6,
+  "baisses": 3,
+  "baisse_med": 4.615384615384616,
+  "med_vente": 57.0,
   "hist": {
    "counts": [
     12,
-    33,
-    100,
-    208,
-    182,
-    188,
+    30,
+    98,
+    207,
+    183,
+    189,
     148,
-    71,
+    70,
     65,
-    23,
-    29,
+    22,
+    30,
     4,
     8,
     3,
     8,
-    6,
+    5,
     12,
     4,
     8,
     13
    ],
-   "total": 1125
+   "total": 1119
   },
-  "jour_precedent": "2026-12-14",
+  "jour_precedent": "2026-12-15",
   "med_offre_delta": 0.0
  },
  "ecartees": {
-  "hors_bande": 2576,
+  "hors_bande": 2579,
   "lots": 1373,
-  "etranger": 909
+  "etranger": 911
  },
  "couverture": {
-  "ts": "2026-12-15 22:18",
+  "ts": "2026-12-16 09:16",
   "complet": 1,
   "pages": 79,
   "tranches": 37,
-  "fuites": 5
+  "fuites": 0
  }
 }
